@@ -1,4 +1,6 @@
 你现在使用的这个图片批量助手，采用的是 Python + Playwright 浏览器自动化技术，属于 RPA（机器人流程自动化）的一种。
+<img width="1162" height="767" alt="image" src="https://github.com/user-attachments/assets/9b088344-22c8-46f4-8665-cb209e30f0f9" />
+
 
 简单来说，就是让程序代替你操作浏览器，按照你平时手动上传图片的流程自动执行。
 一、整体运行原理
